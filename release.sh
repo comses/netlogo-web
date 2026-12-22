@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Mirrors a NetLogo Web version as a GitHub release, along with the source it was built from.
+# Mirrors a NetLogo Web version as a GitHub release that links to the source it was built from.
 # usage: ./release.sh 2.16.3
 set -euo pipefail
 
@@ -24,9 +24,6 @@ page=netlogo-web-$version.html
 original=https://www.netlogoweb.org/versions/$version.html
 download "$original" "$page"
 download "$raw/Galapagos/v$version/LICENSE.txt" LICENSE.txt
-download "$github/Galapagos/archive/v$version.tar.gz" "source-galapagos-v$version.tar.gz"
-download "$github/Tortoise/archive/$tortoise.tar.gz" "source-tortoise-$tortoise.tar.gz"
-download "$github/NetLogo/archive/$netlogo.tar.gz" "source-netlogo-$netlogo.tar.gz"
 sha256=$(shasum -a 256 "$files/$page" | cut -d' ' -f1)
 
 git tag "$version"

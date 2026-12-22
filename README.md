@@ -2,7 +2,7 @@
 
 Unmodified copies of the standalone [NetLogo Web](https://www.netlogoweb.org) page, kept so that builds don't depend on old versions staying online. This is an unofficial mirror: NetLogo Web is made by Uri Wilensky and the [Center for Connected Learning](https://ccl.northwestern.edu) at Northwestern University.
 
-Each [release](../../releases) has the page, its sha256 and the source it was built from.
+Each [release](../../releases) has the page, its sha256 and links to the source it was built from.
 
 ## License
 
